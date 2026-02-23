@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Prueba2</string>
+    <string name="texto1">Texto no hardcodeado</string>
 </resources>
